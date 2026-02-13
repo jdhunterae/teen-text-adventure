@@ -1,0 +1,14 @@
+{
+  "id": "demo_world",
+  "name": "Friday Night Problem",
+  "start_room": "bedroom",
+  "player": {
+    "inventory": [],
+    "keywords": [],
+    "flags": [],
+    "skills": {
+      "speech": 25,
+      "confidence": 20
+    }
+  }
+}

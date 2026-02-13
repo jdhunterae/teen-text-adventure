@@ -1,0 +1,157 @@
+{
+  "maya_greeting": {
+    "npc_text": "Hey. You heard about the show tonight?",
+    "options": [
+      {
+        "text": "Tell me about the show.",
+        "effects": [
+          {
+            "type": "learn_keyword",
+            "keyword": "the_show"
+          }
+        ]
+      },
+      {
+        "text": "Do you know the password?",
+        "conditions": [
+          {
+            "type": "has_keyword",
+            "keyword": "the_show"
+          }
+        ],
+        "next": "maya_password"
+      },
+      {
+        "text": "What’s wrong?",
+        "next": "maya_notebook"
+      }
+    ]
+  },
+  "maya_notebook": {
+    "npc_text": "I lost my math notebook somewhere at the mall. I'm dead if I don’t get it back.",
+    "effects": [
+      {
+        "type": "learn_keyword",
+        "keyword": "lost_notebook"
+      }
+    ],
+    "options": [
+      {
+        "text": "I'll help you find it.",
+        "effects": [
+          {
+            "type": "set_flag",
+            "flag": "promised_to_help_maya"
+          }
+        ]
+      }
+    ]
+  },
+  "maya_password": {
+    "npc_text": "I’m not just giving that out.",
+    "options": [
+      {
+        "text": "Come on, I won’t tell anyone.",
+        "conditions": [
+          {
+            "type": "skill_at_least",
+            "skill": "speech",
+            "value": 30
+          }
+        ],
+        "effects": [
+          {
+            "type": "learn_keyword",
+            "keyword": "club_password"
+          }
+        ]
+      }
+    ]
+  },
+  "janitor_greeting": {
+    "npc_text": "Kids leave stuff everywhere.",
+    "options": [
+      {
+        "text": "Did someone leave a notebook here?",
+        "effects": [
+          {
+            "type": "learn_keyword",
+            "keyword": "notebook_location"
+          }
+        ]
+      }
+    ]
+  },
+  "trent_greeting": {
+    "npc_text": "Where do you think you're going, nerd?",
+    "options": [
+      {
+        "text": "Move.",
+        "conditions": [
+          {
+            "type": "skill_at_least",
+            "skill": "confidence",
+            "value": 40
+          }
+        ],
+        "effects": [
+          {
+            "type": "set_flag",
+            "flag": "trent_backed_off"
+          }
+        ]
+      }
+    ]
+  },
+  "bouncer_greeting": {
+    "npc_text": "Password?",
+    "options": [
+      {
+        "text": "Neon Tiger.",
+        "conditions": [
+          {
+            "type": "has_keyword",
+            "keyword": "club_password"
+          }
+        ],
+        "effects": [
+          {
+            "type": "set_flag",
+            "flag": "club_unlocked"
+          }
+        ]
+      },
+      {
+        "text": "Maya sent me.",
+        "conditions": [
+          {
+            "type": "has_flag",
+            "flag": "returned_notebook_to_maya"
+          }
+        ],
+        "effects": [
+          {
+            "type": "set_flag",
+            "flag": "club_unlocked"
+          }
+        ]
+      },
+      {
+        "text": "Come on, just let me in.",
+        "conditions": [
+          {
+            "type": "skill_at_least",
+            "skill": "speech",
+            "value": 50
+          }
+        ],
+        "effects": [
+          {
+            "type": "set_flag",
+            "flag": "club_unlocked"
+          }
+        ]
+      }
+    ]
+  }
+}

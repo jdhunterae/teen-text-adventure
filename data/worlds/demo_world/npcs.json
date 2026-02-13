@@ -1,0 +1,18 @@
+{
+  "maya": {
+    "name": "Maya",
+    "start_dialogue": "maya_greeting"
+  },
+  "trent": {
+    "name": "Trent",
+    "start_dialogue": "trent_greeting"
+  },
+  "janitor": {
+    "name": "Janitor",
+    "start_dialogue": "janitor_greeting"
+  },
+  "bouncer": {
+    "name": "Bouncer",
+    "start_dialogue": "bouncer_greeting"
+  }
+}

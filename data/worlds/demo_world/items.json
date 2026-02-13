@@ -1,0 +1,12 @@
+{
+    "notebook": {
+        "name": "Your Notebook",
+        "description": "A battered notebook full of doodles and half-finished homework.",
+        "portable": true
+    },
+    "math_notebook": {
+        "name": "Math Notebook",
+        "description": "Maya's missing math notebook.",
+        "portable": true
+    }
+}

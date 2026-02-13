@@ -1,0 +1,50 @@
+{
+    "bedroom": {
+        "name": "Your Bedroom",
+        "description": "Posters on the wall. Clothes on the floor. Your phone buzzes occasionally.",
+        "exits": {
+            "school": "school_hallway",
+            "mall": "mall_food_court"
+        },
+        "items": [
+            "notebook"
+        ],
+        "npcs": []
+    },
+    "school_hallway": {
+        "name": "School Hallway",
+        "description": "Lockers slam. Students drift between classes.",
+        "exits": {
+            "home": "bedroom",
+            "mall": "mall_food_court"
+        },
+        "items": [],
+        "npcs": [
+            "maya",
+            "trent"
+        ]
+    },
+    "mall_food_court": {
+        "name": "Mall Food Court",
+        "description": "Neon lights, loud chatter, and the smell of fries.",
+        "exits": {
+            "home": "bedroom",
+            "club": "club_entrance"
+        },
+        "items": [
+            "math_notebook"
+        ],
+        "npcs": [
+            "janitor"
+        ]
+    },
+    "club_entrance": {
+        "name": "Basement Club Entrance",
+        "description": "A heavy door with bass thumping behind it. A bouncer stands guard.",
+        "exits": {},
+        "items": [],
+        "npcs": [
+            "bouncer"
+        ]
+    }
+}
