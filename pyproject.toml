@@ -1,0 +1,10 @@
+[project]
+name = "teen-text-adventure"
+version = "0.1.0"
+requires-python = ">=3.12"
+description = "A modern text adventure with keywords, skills, and dialogue gating."
+readme = "README.md"
+license = {text = "MIT"}
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
